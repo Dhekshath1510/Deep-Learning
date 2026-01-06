@@ -48,13 +48,13 @@
 15. [Deep Learning for Natural Language Processing](https://www.manning.com/books/deep-learning-for-natural-language-processing) - by Stephan Raaijmakers
 16. [Deep Learning Patterns and Practices](https://www.manning.com/books/deep-learning-patterns-and-practices) - by Andrew Ferlitsch
 17. [Inside Deep Learning](https://www.manning.com/books/inside-deep-learning) - by Edward Raff
-18. [Deep Learning with Python, Second Edition](https://www.manning.com/books/deep-learning-with-python-second-edition) - by François Chollet
+18. [Deep Learning with Python, Second Edition](https://www.manning.com/books/deep-learning-with-python-second-edition) - by Fran�ois Chollet
 19. [Evolutionary Deep Learning](https://www.manning.com/books/evolutionary-deep-learning) - by Micheal Lanham
 20. [Engineering Deep Learning Platforms](https://www.manning.com/books/engineering-deep-learning-platforms) - by Chi Wang and Donald Szeto
-21. [Deep Learning with R, Second Edition](https://www.manning.com/books/deep-learning-with-r-second-edition) - by François Chollet with Tomasz Kalinowski and J. J. Allaire
+21. [Deep Learning with R, Second Edition](https://www.manning.com/books/deep-learning-with-r-second-edition) - by Fran�ois Chollet with Tomasz Kalinowski and J. J. Allaire
 22. [Regularization in Deep Learning](https://www.manning.com/books/regularization-in-deep-learning) - by Liu Peng
 23. [Jax in Action](https://www.manning.com/books/jax-in-action) - by Grigory Sapunov
-24. [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow](https://www.knowledgeisle.com/wp-content/uploads/2019/12/2-Aur%C3%A9lien-G%C3%A9ron-Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow_-Concepts-Tools-and-Techniques-to-Build-Intelligent-Systems-O%E2%80%99Reilly-Media-2019.pdf) by Aurélien Géron  | Oct 15, 2019
+24. [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow](https://www.knowledgeisle.com/wp-content/uploads/2019/12/2-Aur%C3%A9lien-G%C3%A9ron-Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow_-Concepts-Tools-and-Techniques-to-Build-Intelligent-Systems-O%E2%80%99Reilly-Media-2019.pdf) by Aur�lien G�ron  | Oct 15, 2019
 
 ### Courses
 
@@ -62,7 +62,7 @@
 2.  [Machine Learning - Caltech](http://work.caltech.edu/lectures.html) by Yaser Abu-Mostafa (2012-2014)
 3.  [Machine Learning - Carnegie Mellon](http://www.cs.cmu.edu/~tom/10701_sp11/lectures.shtml) by Tom Mitchell (Spring 2011)
 2.  [Neural Networks for Machine Learning](https://class.coursera.org/neuralnets-2012-001) by Geoffrey Hinton in Coursera (2012)
-3.  [Neural networks class](https://www.youtube.com/playlist?list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH) by Hugo Larochelle from Université de Sherbrooke (2013)
+3.  [Neural networks class](https://www.youtube.com/playlist?list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH) by Hugo Larochelle from Universit� de Sherbrooke (2013)
 4.  [Deep Learning Course](http://cilvr.cs.nyu.edu/doku.php?id=deeplearning:slides:start) by CILVR lab @ NYU (2014)
 5.  [A.I - Berkeley](https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/courseware/) by Dan Klein and Pieter Abbeel (2013)
 6.  [A.I - MIT](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/) by Patrick Henry Winston (2010)
@@ -101,7 +101,7 @@
 40. [AWS Machine Learning](https://aws.training/machinelearning) Machine Learning and Deep Learning Courses from Amazon's Machine Learning university
 41. [Intro to Deep Learning with PyTorch](https://www.udacity.com/course/deep-learning-pytorch--ud188) - A great introductory course on Deep Learning by Udacity and Facebook AI
 42. [Deep Learning by Kaggle](https://www.kaggle.com/learn/deep-learning) - Kaggle's  free course on Deep Learning
-43. [Yann LeCun’s Deep Learning Course at CDS](https://cds.nyu.edu/deep-learning/) - DS-GA 1008 · SPRING 2021 
+43. [Yann LeCun�s Deep Learning Course at CDS](https://cds.nyu.edu/deep-learning/) - DS-GA 1008 � SPRING 2021 
 44. [Neural Networks and Deep Learning](https://webcms3.cse.unsw.edu.au/COMP9444/19T3/) - COMP9444 19T3
 45. [Deep Learning A.I.Shelf](http://aishelf.org/category/ia/deep-learning/)
 
@@ -150,7 +150,7 @@
 1.  [ImageNet Classification with Deep Convolutional Neural Networks](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
 2.  [Using Very Deep Autoencoders for Content Based Image Retrieval](http://www.cs.toronto.edu/~hinton/absps/esann-deep-final.pdf)
 3.  [Learning Deep Architectures for AI](http://www.iro.umontreal.ca/~lisa/pointeurs/TR1312.pdf)
-4.  [CMU’s list of papers](http://deeplearning.cs.cmu.edu/)
+4.  [CMU�s list of papers](http://deeplearning.cs.cmu.edu/)
 5.  [Neural Networks for Named Entity Recognition](http://nlp.stanford.edu/~socherr/pa4_ner.pdf) [zip](http://nlp.stanford.edu/~socherr/pa4-ner.zip)
 6. [Training tricks by YB](http://www.iro.umontreal.ca/~bengioy/papers/YB-tricks.pdf)
 7. [Geoff Hinton's reading list (all papers)](http://www.cs.toronto.edu/~hinton/deeprefs.html)
@@ -233,7 +233,7 @@
 28. [Visual Paper Summary: ALBERT (A Lite BERT)](https://amitness.com/2020/02/albert-visual-summary/)
 28. [Semi-Supervised Deep Learning with GANs for Melanoma Detection](https://www.manning.com/liveproject/semi-supervised-deep-learning-with-gans-for-melanoma-detection/)
 29. [Named Entity Recognition using Reformers](https://github.com/SauravMaheshkar/Trax-Examples/blob/main/NLP/NER%20using%20Reformer.ipynb)
-30. [Deep N-Gram Models on Shakespeare’s works](https://github.com/SauravMaheshkar/Trax-Examples/blob/main/NLP/Deep%20N-Gram.ipynb)
+30. [Deep N-Gram Models on Shakespeare�s works](https://github.com/SauravMaheshkar/Trax-Examples/blob/main/NLP/Deep%20N-Gram.ipynb)
 31. [Wide Residual Networks](https://github.com/SauravMaheshkar/Trax-Examples/blob/main/vision/illustrated-wideresnet.ipynb)
 32. [Fashion MNIST using Flax](https://github.com/SauravMaheshkar/Flax-Examples)
 33. [Fake News Classification (with streamlit deployment)](https://github.com/SauravMaheshkar/Fake-News-Classification)
@@ -264,7 +264,7 @@
 18. [ Brian Kingsbury ](http://researcher.watson.ibm.com/researcher/view.php?person=us-bedk)
 19. [ Christopher Manning ](http://nlp.stanford.edu/~manning/)
 20. [ Clement Farabet ](http://www.clement.farabet.net/)
-21. [ Dan Claudiu Cireșan ](http://www.idsia.ch/~ciresan/)
+21. [ Dan Claudiu Cire?an ](http://www.idsia.ch/~ciresan/)
 22. [ David Reichert ](http://serre-lab.clps.brown.edu/person/david-reichert/)
 23. [ Derek Rose ](http://mil.engr.utk.edu/nmil/member/5.html)
 24. [ Dong Yu ](http://research.microsoft.com/en-us/people/dongyu/default.aspx)
@@ -276,11 +276,11 @@
 30. [ Geoffrey Hinton ](http://www.cs.toronto.edu/~hinton/)
 31. [ George Dahl ](http://www.cs.toronto.edu/~gdahl/)
 32. [ Graham Taylor ](http://www.uoguelph.ca/~gwtaylor/)
-33. [ Grégoire Montavon ](http://gregoire.montavon.name/)
-34. [ Guido Francisco Montúfar ](http://personal-homepages.mis.mpg.de/montufar/)
+33. [ Gr�goire Montavon ](http://gregoire.montavon.name/)
+34. [ Guido Francisco Mont�far ](http://personal-homepages.mis.mpg.de/montufar/)
 35. [ Guillaume Desjardins ](http://brainlogging.wordpress.com/)
 36. [ Hannes Schulz ](http://www.ais.uni-bonn.de/~schulz/)
-37. [ Hélène Paugam-Moisy ](http://www.lri.fr/~hpaugam/)
+37. [ H�l�ne Paugam-Moisy ](http://www.lri.fr/~hpaugam/)
 38. [ Honglak Lee ](http://web.eecs.umich.edu/~honglak/)
 39. [ Hugo Larochelle ](http://www.dmi.usherb.ca/~larocheh/index_en.html)
 40. [ Ilya Sutskever ](http://www.cs.toronto.edu/~ilya/)
@@ -292,7 +292,7 @@
 46. [ Jiquan Mgiam ](http://cs.stanford.edu/~jngiam/)
 47. [ Joseph Turian ](http://www-etud.iro.umontreal.ca/~turian/)
 48. [ Joshua Matthew Susskind ](http://aclab.ca/users/josh/index.html)
-49. [ Jürgen Schmidhuber ](http://www.idsia.ch/~juergen/)
+49. [ J�rgen Schmidhuber ](http://www.idsia.ch/~juergen/)
 50. [ Justin A. Blanco ](https://sites.google.com/site/blancousna/)
 51. [ Koray Kavukcuoglu ](http://koray.kavukcuoglu.org/)
 52. [ KyungHyun Cho ](http://users.ics.aalto.fi/kcho/)
@@ -300,7 +300,7 @@
 54. [ Lucas Theis ](http://www.kyb.tuebingen.mpg.de/nc/employee/details/lucas.html)
 55. [ Ludovic Arnold ](http://ludovicarnold.altervista.org/home/)
 56. [ Marc'Aurelio Ranzato ](http://www.cs.nyu.edu/~ranzato/)
-57. [ Martin Längkvist ](http://aass.oru.se/~mlt/)
+57. [ Martin L�ngkvist ](http://aass.oru.se/~mlt/)
 58. [ Misha Denil ](http://mdenil.com/)
 59. [ Mohammad Norouzi ](http://www.cs.toronto.edu/~norouzi/)
 60. [ Nando de Freitas ](http://www.cs.ubc.ca/~nando/)
@@ -325,13 +325,13 @@
 79. [ Ronan Collobert ](http://ronan.collobert.com/)
 80. [ Ruslan Salakhutdinov ](http://www.utstat.toronto.edu/~rsalakhu/)
 81. [ Sebastian Gerwinn ](http://www.kyb.tuebingen.mpg.de/nc/employee/details/sgerwinn.html)
-82. [ Stéphane Mallat ](http://www.cmap.polytechnique.fr/~mallat/)
+82. [ St�phane Mallat ](http://www.cmap.polytechnique.fr/~mallat/)
 83. [ Sven Behnke ](http://www.ais.uni-bonn.de/behnke/)
 84. [ Tapani Raiko ](http://users.ics.aalto.fi/praiko/)
 85. [ Tara Sainath ](https://sites.google.com/site/tsainath/)
 86. [ Tijmen Tieleman ](http://www.cs.toronto.edu/~tijmen/)
 87. [ Tom Karnowski ](http://mil.engr.utk.edu/nmil/member/36.html)
-88. [ Tomáš Mikolov ](https://research.facebook.com/tomas-mikolov)
+88. [ Tom� Mikolov ](https://research.facebook.com/tomas-mikolov)
 89. [ Ueli Meier ](http://www.idsia.ch/~meier/)
 90. [ Vincent Vanhoucke ](http://vincent.vanhoucke.com)
 91. [ Volodymyr Mnih ](http://www.cs.toronto.edu/~vmnih/)
@@ -342,8 +342,8 @@
 96. [ Youzhi (Will) Zou ](http://ai.stanford.edu/~wzou)
 97. [ Fei-Fei Li ](http://vision.stanford.edu/feifeili)
 98. [ Ian Goodfellow ](https://research.google.com/pubs/105214.html)
-99. [ Robert Laganière ](http://www.site.uottawa.ca/~laganier/)
-100. [Merve Ayyüce Kızrak](http://www.ayyucekizrak.com/)
+99. [ Robert Lagani�re ](http://www.site.uottawa.ca/~laganier/)
+100. [Merve Ayy�ce K�zrak](http://www.ayyucekizrak.com/)
 
 
 ### Websites
@@ -588,7 +588,7 @@
 48.  [Caffe2 - A New Lightweight, Modular, and Scalable Deep Learning Framework](https://github.com/caffe2/caffe2)
 49.  [deeplearn.js - Hardware-accelerated deep learning and linear algebra (NumPy) library for the web](https://github.com/PAIR-code/deeplearnjs)
 50.  [TVM - End to End Deep Learning Compiler Stack for CPUs, GPUs and specialized accelerators](https://tvm.ai/)
-51.  [Coach - Reinforcement Learning Coach by Intel® AI Lab](https://github.com/NervanaSystems/coach)
+51.  [Coach - Reinforcement Learning Coach by Intel� AI Lab](https://github.com/NervanaSystems/coach)
 52.  [albumentations - A fast and framework agnostic image augmentation library](https://github.com/albu/albumentations)
 53.  [Neuraxle - A general-purpose ML pipelining framework](https://github.com/Neuraxio/Neuraxle)
 54.  [Catalyst: High-level utils for PyTorch DL & RL research. It was developed with a focus on reproducibility, fast experimentation and code/ideas reusing](https://github.com/catalyst-team/catalyst)
@@ -601,7 +601,7 @@
 61.  [Feast - A Feature Store for ML for GCP by Gojek/Google](https://github.com/gojek/feast)
 62.  [PyTorch Geometric Temporal - Representation learning on dynamic graphs](https://github.com/gojek/feast)
 63.  [lightly - A computer vision framework for self-supervised learning](https://github.com/lightly-ai/lightly)
-64.  [Trax — Deep Learning with Clear Code and Speed](https://github.com/google/trax)
+64.  [Trax � Deep Learning with Clear Code and Speed](https://github.com/google/trax)
 65.  [Flax - a neural network ecosystem for JAX that is designed for flexibility](https://github.com/google/flax)
 66.  [QuickVision](https://github.com/Quick-AI/quickvision)
 67.  [Colossal-AI - An Integrated Large-scale Model Training System with Efficient Parallelization Techniques](https://github.com/hpcaitech/ColossalAI)
@@ -622,7 +622,7 @@
 8.  [Neptune](https://neptune.ai/) - Lightweight tool for experiment tracking and results visualization. 
 9.  [CatalyzeX](https://chrome.google.com/webstore/detail/code-finder-for-research/aikkeehnlfpamidigaffhfmgbkdeheil) - Browser extension ([Chrome](https://chrome.google.com/webstore/detail/code-finder-for-research/aikkeehnlfpamidigaffhfmgbkdeheil) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/code-finder-catalyzex/)) that automatically finds and links to code implementations for ML papers anywhere online: Google, Twitter, Arxiv, Scholar, etc.
 10. [Determined](https://github.com/determined-ai/determined) - Deep learning training platform with integrated support for distributed training, hyperparameter tuning, smart GPU scheduling, experiment tracking, and a model registry.
-11. [DAGsHub](https://dagshub.com/) - Community platform for Open Source ML – Manage experiments, data & models and create collaborative ML projects easily.
+11. [DAGsHub](https://dagshub.com/) - Community platform for Open Source ML � Manage experiments, data & models and create collaborative ML projects easily.
 12. [hub](https://github.com/activeloopai/Hub) - Fastest unstructured dataset management for TensorFlow/PyTorch by activeloop.ai. Stream & version-control data. Converts large data into single     numpy-like array on the cloud, accessible on any machine.
 13. [DVC](https://dvc.org/) - DVC is built to make ML models shareable and reproducible. It is designed to handle large files, data sets, machine learning models, and metrics as well as code.
 14. [CML](https://cml.dev/) - CML helps you bring your favorite DevOps tools to machine learning.
@@ -663,8 +663,10 @@
 29. [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.oa4rzez3g)
 30. [Siraj Raval's Deep Learning tutorials](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A)
 31. [Dockerface](https://github.com/natanielruiz/dockerface) - Easy to install and use deep learning Faster R-CNN face detection for images and video in a docker container.
+
 32. [Awesome Deep Learning Music](https://github.com/ybayle/awesome-deep-learning-music) - Curated list of articles related to deep learning scientific research applied to music
 33. [Awesome Graph Embedding](https://github.com/benedekrozemberczki/awesome-graph-embedding) - Curated list of articles related to deep learning scientific research on graph structured data at the graph level.
+35. [Awesome RAG Production](https://github.com/Yigtwxx/Awesome-RAG-Production) - Curated list of production-grade tools and best practices for building scalable RAG systems.
 34. [Awesome Network Embedding](https://github.com/chihming/awesome-network-embedding) - Curated list of articles related to deep learning scientific research on graph structured data at the node level.
 35. [Microsoft Recommenders](https://github.com/Microsoft/Recommenders) contains examples, utilities and best practices for building recommendation systems. Implementations of several state-of-the-art algorithms are provided for self-study and customization in your own applications.
 36. [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/) - Andrej Karpathy blog post about using RNN for generating text.
